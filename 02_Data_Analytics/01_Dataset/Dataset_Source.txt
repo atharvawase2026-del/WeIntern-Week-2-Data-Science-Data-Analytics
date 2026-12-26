@@ -1,0 +1,17 @@
+Dataset Name:Retail Sales Dataset
+
+Dataset Type:Simulated Retail Sales Data
+
+Dataset Source:Prepared for the WeIntern Week 2 Data Analytics Project for educational and analytical purposes.
+
+Dataset Size:200 records and 11 columns.
+
+Dataset Description:
+
+The dataset contains structured retail sales information,
+including order details, customer names, product names, product categories, geographical regions, quantities, unit prices, unit costs, sales, and profit.
+
+Data Note:
+
+The dataset is simulated and intended for practicing data cleaning, statistical analysis, 
+SQL querying, and business intelligence visualization. It does not represent actual commercial transactions.

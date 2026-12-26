@@ -1,0 +1,81 @@
+Order ID,Order Date,Product Category,Product Name,Region,Quantity,Unit Price,Discount,Sales,Payment Method,Customer Age
+ORD001,2026-02-05,Electronics,Headphones,North,3,499.0,0.05,1422.15,UPI,55.0
+ORD002,2026-03-01,Beauty,Face Wash,North,1,249.0,0.05,236.55,Credit Card,59.0
+ORD003,2026-02-10,Beauty,Moisturizer,West,4,699.0,0.0,2796.0,Debit Card,35.0
+ORD004,2026-04-08,Fashion,Shoes,North,3,249.0,0.0,747.0,Debit Card,40.0
+ORD005,2026-04-07,Home,Mixer,North,4,1999.0,0.0,7996.0,Debit Card,
+ORD006,2026-03-16,Home,Lamp,North,1,199.0,0.05,189.05,Credit Card,24.0
+ORD007,2026-04-05,Beauty,Shampoo,East,4,899.0,0.05,3416.2,Credit Card,60.0
+ORD008,2026-03-04,Home,Mixer,South,5,399.0,10%,1596.0,Cash on Delivery,42.0
+ORD009,2026-01-09,Home,Lamp,East,3,199.0,0.05,567.15,Cash on Delivery,35.0
+ORD010,2026-05-08,Electronics,Mouse,West,5,899.0,0.05,4270.25,Cash on Delivery,27.0
+ORD011,2026-03-09,Home,Lamp,West,2,1999.0,0.2,3198.4,Cash on Delivery,41.0
+ORD012,2026-01-13,Fashion,Shoes,North,5,1599.0,0.0,7995.0,Credit Card,58.0
+ORD013,2026-04-08,Fashion,Jacket,,5,249.0,0.15,1058.25,Debit Card,53.0
+ORD014,2026-01-29,Electronics,Headphones,East,5,699.0,0.1,3145.5,Cash on Delivery,28.0
+ORD015,2026-05-10,Beauty,Face Wash,North,3,1999.0,0.05,5697.15,Debit Card,58.0
+ORD016,2026-05-16,Fashion,Shoes,North,3,399.0,0.2,957.6,Debit Card,49.0
+ORD017,2026-01-15,Electronics,Headphones,South,3,699.0,0.05,1992.15,UPI,23.0
+ORD018,2026-05-02,Beauty,Face Wash,South,5,399.0,0.05,1895.25,Debit Card,51.0
+ORD019,2026-04-13,Beauty,Moisturizer,East,5,499.0,0.1,2245.5,Cash on Delivery,51.0
+ORD020,2026-03-28,Beauty,Face Wash,North,2,,0.0,998.0,Credit Card,55.0
+ORD021,2026-01-18,Fashion,T-Shirt,North,1,199.0,0.05,189.05,Debit Card,22.0
+ORD022,2026-02-03,Fashion,Backpack,West,4,499.0,0.2,1596.8,Credit Card,48.0
+ORD023,2026-04-01,Beauty,Moisturizer,West,1,249.0,0.05,211.65,Cash on Delivery,47.0
+ORD024,2026-01-28,Electronics,Headphones,South,1,1299.0,0.1,1169.1,Credit Card,30.0
+ORD025,2026-04-29,Beauty,Moisturizer,South,4,399.0,0.1,1436.4,UPI,46.0
+ORD026,2026-03-02,Electronics,Headphones,South,5,199.0,0.0,995.0,Cash on Delivery,49.0
+ORD027,2026-04-08,electronics,Moisturizer,North,4,199.0,0.05,756.2,Cash on Delivery,34.0
+ORD028,2026-02-09,Beauty,Shampoo,South,4,1999.0,0.15,6796.6,Debit Card,31.0
+ORD029,2026-05-30,Electronics,Headphones,West,3,199.0,0.0,597.0,Credit Card,21.0
+ORD030,2026-04-14,Electronics,Mouse,North,1,249.0,0.05,236.55,Credit Card,55.0
+ORD031,2026-03-08,Electronics,Headphones,South,4,1999.0,0.1,7196.4,Debit Card,33.0
+ORD032,2026-03-22,Home,Cookware,North,2,699.0,0.15,1188.3,UPI,47.0
+ORD033,2026-03-09,Electronics,Headphones,South,5,499.0,0.2,1996.0,Debit Card,22.0
+ORD034,2026-05-20,Fashion,Backpack,East,3,399.0,0.15,1017.45,upi,60.0
+ORD035,2026-01-28,Home,Mixer,South,2,699.0,0.0,1398.0,Debit Card,36.0
+ORD036,2026-05-06,Fashion,Backpack,East,2,699.0,0.2,1118.4,UPI,23.0
+ORD037,2026-02-03,Beauty,Shampoo,East,1,199.0,0.1,179.1,Credit Card,46.0
+ORD038,2026-05-20,Beauty,Face Wash,North,1,249.0,0.05,236.55,Debit Card,55.0
+ORD039,2026-04-04,Fashion,Jacket,North,2,199.0,0.1,358.2,Debit Card,31.0
+ORD040,2026-02-09,Fashion,T-Shirt,South,3,1999.0,0.15,5097.45,Credit Card,29.0
+ORD041,2026-03-05,Beauty,Face Wash,East,2,899.0,0.15,1528.3,Credit Card,24.0
+ORD042,15/03/2026,Beauty,Face Wash,East,4,499.0,0.05,1896.2,Debit Card,32.0
+ORD043,2026-03-13,Fashion,T-Shirt,North,2,1299.0,0.1,2338.2,Debit Card,40.0
+ORD044,2026-02-15,Beauty,Shampoo,East,1,249.0,0.1,224.1,UPI,24.0
+ORD045,2026-05-11,Beauty,Shampoo,North,3,1299.0,0.2,3117.6,Cash on Delivery,54.0
+ORD046,2026-05-14,Fashion,Backpack,South,1,1299.0,0.0,1299.0,Debit Card,45.0
+ORD047,2026-03-18,Electronics,Keyboard,East,5,899.0,0.0,4495.0,Cash on Delivery,38.0
+ORD048,2026-04-18,Beauty,Shampoo,West,5,399.0,0.05,1895.25,Credit Card,57.0
+ORD049,2026-03-15,Home,Cookware,South,5,199.0,0.1,895.5,Cash on Delivery,55.0
+ORD050,2026-05-11,Home,Cookware,West,4,1599.0,0.05,6076.2,Credit Card,60.0
+ORD051,2026-03-02,Electronics,Keyboard,East,5,899.0,0.0,4495.0,Credit Card,30.0
+ORD052,2026-01-19,Fashion,T-Shirt,West,1,499.0,0.15,424.15,Cash on Delivery,58.0
+ORD053,2026-02-07,Fashion,Jacket,North, 3 ,1299.0,0.05,4936.2,UPI,45.0
+ORD054,2026-05-23,Fashion,Shoes,South,5,1599.0,0.0,7995.0,UPI,47.0
+ORD055,2026-03-23,Fashion,Jacket,West,5,1999.0,0.2,7996.0,Cash on Delivery,53.0
+ORD056,2026-03-05,Beauty,Moisturizer,East,4,1599.0,0.1,5756.4,Cash on Delivery,58.0
+ORD057,2026-03-02,Fashion,Backpack,East,4,249.0,0.1,896.4,Debit Card,38.0
+ORD058,2026-02-09,Electronics,Mouse,South,2,499.0,0.15,848.3,UPI,44.0
+ORD059,2026-01-16,Beauty,Shampoo,South,5,1599.0,0.15,6795.75,Cash on Delivery,42.0
+ORD060,2026-03-18,Electronics,Smartwatch,West,4,199.0,0.1,716.4,Cash on Delivery,52.0
+ORD061,2026-05-05,Fashion,Jacket,North,2,699.0,0.15,1188.3,Cash on Delivery,39.0
+ORD062,2026-05-17,Beauty,Moisturizer,North,4,999999,0.2,1276.8,Cash on Delivery,55.0
+ORD063,2026-02-16,Electronics,Headphones,North,4,399.0,0.15,1356.6,Debit Card,42.0
+ORD064,2026-04-08,Home,Lamp,East,4,899.0,0.1,3236.4,Cash on Delivery,34.0
+ORD065,2026-03-31,Electronics,Smartwatch,South,1,1999.0,0.0,1999.0,UPI,59.0
+ORD066,2026-02-09,Electronics,Headphones,South,2,499.0,0.0,998.0,Credit Card,48.0
+ORD067,2026-02-12,Electronics,Mouse,North,4,699.0,0.1,2516.4,Credit Card,37.0
+ORD068,2026-02-20,Electronics,Headphones,North,3,1299.0,0.15,3312.45,Credit Card,24.0
+ORD069,2026-05-17,Home,Mixer,West,5,199.0,0.1,895.5,Debit Card,22.0
+ORD070,2026-04-21,Home,Mixer,East,4,1599.0,0.0,6396.0,Cash on Delivery,27.0
+ORD071,2026-05-18,Beauty,Moisturizer,West,5,699.0,0.2,,Cash on Delivery,45.0
+ORD072,2026-04-26,Home,Bedsheet,South,2,249.0,0.1,448.2,Cash on Delivery,54.0
+ORD073,2026-02-16,Beauty,Shampoo,West,1,1599.0,0.1,1439.1,Credit Card,40.0
+ORD074,2026-01-03,Home,Bedsheet,South,3,699.0,0.2,1677.6,UPI,33.0
+ORD075,2026-05-06,Beauty,Perfume,West,5,499.0,0.15,2120.75,UPI,23.0
+ORD076,2026-05-29,Home,Lamp,East,4,499.0,0.1,1796.4,Cash on Delivery,53.0
+ORD077,2026-04-27,Home,Cookware,East,5,899.0,0.1,4045.5,Debit Card,34.0
+ORD078,2026-05-18,Fashion,T-Shirt,South,2,899.0,0.0,1798.0,Credit Card,31.0
+ORD079,2026-03-14,Beauty,Shampoo,North,5,1999.0,0.2,7996.0,Credit Card,36.0
+ORD009,2026-01-09,Home,Lamp,East,3,199.0,0.05,567.15,Cash on Delivery,35.0
